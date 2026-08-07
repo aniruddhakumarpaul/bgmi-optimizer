@@ -1,0 +1,18 @@
+# Android and local build outputs
+build/
+out/
+.gradle/
+.idea/
+local.properties
+
+# Signing material must never be committed
+*.keystore
+*.jks
+
+# APKs are distributed through GitHub Releases
+*.apk
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+*.swp
